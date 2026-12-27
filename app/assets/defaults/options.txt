@@ -1,4 +1,4 @@
-version:4671
+version:5023
 lang:ko_kr
 fov:0.5
 renderDistance:16
@@ -11,9 +11,9 @@ showSubtitles:false
 directionalAudio:false
 musicToast:"never"
 soundCategory_master:0.5
-soundCategory_music:0.07
+soundCategory_music:0.0
 soundCategory_record:1.0
-soundCategory_weather:0.06
+soundCategory_weather:0.35
 soundCategory_block:1.0
 soundCategory_hostile:1.0
 soundCategory_neutral:1.0

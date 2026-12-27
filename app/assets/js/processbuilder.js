@@ -149,7 +149,7 @@ class ProcessBuilder {
      * mod. It must not be declared as a submodule.
      */
     /**
-     * Copy the Lumenia default settings (options.txt, mod configs) into the game
+     * Copy the Drowned City default settings (options.txt, mod configs) into the game
      * directory. A file is only copied when it does not exist yet, so the player's
      * own changes are never overwritten.
      */
@@ -403,7 +403,7 @@ class ProcessBuilder {
 
         // Java Arguments
         if(process.platform === 'darwin'){
-            args.push('-Xdock:name=LumeniaLauncher')
+            args.push('-Xdock:name=DrownedCityLauncher')
             args.push('-Xdock:icon=' + path.join(__dirname, '..', 'images', 'minecraft.icns'))
         }
         args.push('-Xmx' + ConfigManager.getMaxRAM(this.server.rawServer.id))
@@ -454,7 +454,7 @@ class ProcessBuilder {
 
         // Java Arguments
         if(process.platform === 'darwin'){
-            args.push('-Xdock:name=LumeniaLauncher')
+            args.push('-Xdock:name=DrownedCityLauncher')
             args.push('-Xdock:icon=' + path.join(__dirname, '..', 'images', 'minecraft.icns'))
         }
         args.push('-Xmx' + ConfigManager.getMaxRAM(this.server.rawServer.id))
@@ -556,7 +556,7 @@ class ProcessBuilder {
                             val = args[i].replace(argDiscovery, tempNativePath)
                             break
                         case 'launcher_name':
-                            val = args[i].replace(argDiscovery, 'Lumenia-Launcher')
+                            val = args[i].replace(argDiscovery, 'DrownedCity-Launcher')
                             break
                         case 'launcher_version':
                             val = args[i].replace(argDiscovery, this.launcherVersion)
@@ -750,6 +750,13 @@ class ProcessBuilder {
 
         const libArr = this.vanillaManifest.libraries
         fs.ensureDirSync(tempNativePath)
+
+        // 26.x 부터 네이티브 폴더가 용도별 하위 폴더(java, jna, lwjgl, netty)로 나뉜다.
+        const jvmArgs = (this.vanillaManifest.arguments?.jvm ?? []).filter(arg => typeof arg === 'string')
+        const subDirs = jvmArgs.map(arg => /\$\{natives_directory\}\/(\w+)$/.exec(arg)?.[1]).filter(dir => dir != null)
+        subDirs.forEach(dir => fs.ensureDirSync(path.join(tempNativePath, dir)))
+        const splitNatives = subDirs.includes('java')
+        const nativeTarget = splitNatives ? path.join(tempNativePath, 'java') : tempNativePath
         for(let i=0; i<libArr.length; i++){
             const lib = libArr[i]
             if(isLibraryCompatible(lib.rules, lib.natives)){
@@ -808,6 +815,11 @@ class ProcessBuilder {
                     // Location of native zip.
                     const to = path.join(this.libPath, artifact.path)
 
+                    // 공식 런처처럼 클래스 경로에도 넣어 LWJGL 이 스스로 풀 수 있게 한다.
+                    if(splitNatives) {
+                        libs[lib.name] = to
+                    }
+
                     let zip = new AdmZip(to)
                     let zipEntries = zip.getEntries()
 
@@ -832,11 +844,8 @@ class ProcessBuilder {
 
                         // Extract the file.
                         if(!shouldExclude){
-                            fs.writeFile(path.join(tempNativePath, extractName), zipEntries[i].getData(), (err) => {
-                                if(err){
-                                    logger.error('Error while extracting native library:', err)
-                                }
-                            })
+                            // 게임이 먼저 켜져 파일을 못 찾는 일이 없도록 다 풀고 나서 넘어간다.
+                            fs.writeFileSync(path.join(nativeTarget, extractName), zipEntries[i].getData())
                         }
 
                     }

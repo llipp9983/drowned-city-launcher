@@ -1,20 +1,20 @@
 # Custom Language File for Launcher Customizer
 
 [ejs.app]
-title = "Lumenia Launcher"
+title = "Drowned City Launcher"
 
 [ejs.landing]
-mediaGitHubURL = "https://github.com/llipp9983/lumenia-wiki"
+mediaGitHubURL = "#"
 mediaXURL = "#"
 mediaInstagramURL = "#"
 mediaYouTubeURL = "#"
 mediaDiscordURL = "#"
 
 [ejs.settings]
-sourceGithubLink = "https://github.com/llipp9983/HeliosLauncher"
-supportLink = "https://github.com/llipp9983/HeliosLauncher/issues"
+sourceGithubLink = "https://github.com/llipp9983/drowned-city-launcher"
+supportLink = "https://github.com/llipp9983/drowned-city-launcher/issues"
 
 [ejs.welcome]
-welcomeHeader = "루메니아에 오신 것을 환영합니다"
-welcomeDescription = "루메니아 서버 전용 런처입니다. 마인크래프트 1.21.11과 Fabric, 서버에 필요한 모드를 자동으로 설치하고 업데이트합니다. Microsoft 계정으로 로그인한 뒤 플레이 버튼만 누르면 됩니다."
-welcomeDescCTA = "몇 번의 클릭이면 루메니아로 떠날 수 있어요."
+welcomeHeader = "마지막 항구에 온 것을 환영합니다"
+welcomeDescription = "Drowned City: Last Harbor 전용 런처입니다. 마인크래프트 26.3과 Fabric, 서버에 필요한 모드를 자동으로 설치하고 업데이트합니다. Microsoft 계정으로 로그인한 뒤 플레이 버튼만 누르면 됩니다."
+welcomeDescCTA = "몇 번의 클릭이면 가라앉은 도시로 떠날 수 있어요."

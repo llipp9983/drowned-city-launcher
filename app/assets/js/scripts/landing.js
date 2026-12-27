@@ -1,5 +1,5 @@
 /**
- * Script for landing.ejs (Lumenia home screen).
+ * Script for landing.ejs (Drowned City home screen).
  */
 // Requirements
 const {
@@ -241,7 +241,7 @@ updateSelectedAccount(ConfigManager.getSelectedAccount())
 
 /* Modpack state */
 
-const PACK_KEY = 'lumenia.packVerified'
+const PACK_KEY = 'drownedcity.packVerified'
 
 function packFingerprint(serv){
     return nodeCrypto.createHash('sha1').update(JSON.stringify(serv.rawServer.modules || [])).digest('hex')
@@ -352,6 +352,15 @@ const refreshServerStatus = async (fade = false) => {
 
     let online = false
     let players = null
+    const chosen = (await DistroAPI.getDistribution())?.getServerById(ConfigManager.getSelectedServer())
+    if(chosen != null && !chosen.hostname){
+        // 서버 주소를 아직 정하지 않았다. 배포 파일에 주소가 들어가면 자동으로 상태를 조회한다.
+        card.removeAttribute('data-online')
+        stateEl.setAttribute('data-state', 'waiting')
+        stateEl.lastElementChild.textContent = '준비 중'
+        countEl.innerHTML = '<b>-</b>'
+        return
+    }
     try {
         const serv = (await DistroAPI.getDistribution()).getServerById(ConfigManager.getSelectedServer())
         const servStat = await getServerStatus(47, serv.hostname, serv.port)

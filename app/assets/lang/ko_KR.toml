@@ -212,8 +212,8 @@ checking = "소식을 확인하는 중"
 
 [js.landing.discord]
 loading = "게임을 불러오는 중.."
-joining = "루메니아로 떠나는 중!"
-joined = "루메니아를 탐험하는 중!"
+joining = "가라앉은 도시로 떠나는 중!"
+joined = "가라앉은 도시를 탐험하는 중!"
 
 [js.overlay]
 dismiss = "닫기"

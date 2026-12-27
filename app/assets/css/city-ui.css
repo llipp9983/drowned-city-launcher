@@ -1,29 +1,29 @@
-/* Lumenia Launcher UI
-   Warm charcoal base sampled from the reference art, gold trim, image icons.
+/* Drowned City Launcher UI
+   Night-sea base and lighthouse amber from the server logo, pixel-art icons.
    Loaded after launcher.css, so equal selectors here win. */
 
 @font-face { font-family: 'Gmarket'; src: url('../fonts/GmarketSansMedium.ttf'); font-weight: 500; }
 @font-face { font-family: 'Gmarket'; src: url('../fonts/GmarketSansBold.ttf'); font-weight: 700; }
 
 :root {
-    --night: #1c1a20;
+    --night: #132027;
     --side: 232px;
-    --side-bg-top: #211e22;
-    --side-bg-mid: #282326;
-    --side-bg-low: #25222b;
-    --panel-top: rgba(48, 42, 52, 0.92);
-    --panel-low: rgba(27, 24, 31, 0.94);
-    --panel-solid: #221f26;
-    --line: rgba(255, 228, 176, 0.12);
-    --line-strong: rgba(226, 190, 120, 0.42);
-    --gold: #d6ae62;
-    --gold-hi: #f3d68f;
-    --ink: #f1eadb;
-    --muted: #b3aaa0;
-    --faint: #7b7480;
-    --emerald: #49b04a;
-    --ok: #6cd85a;
-    --warn: #e8b64c;
+    --side-bg-top: #15232b;
+    --side-bg-mid: #192932;
+    --side-bg-low: #182a35;
+    --panel-top: rgba(30, 51, 64, 0.92);
+    --panel-low: rgba(17, 30, 38, 0.94);
+    --panel-solid: #16262f;
+    --line: rgba(255, 227, 176, 0.12);
+    --line-strong: rgba(236, 191, 110, 0.42);
+    --gold: #e0b058;
+    --gold-hi: #fcd686;
+    --ink: #f3ead9;
+    --muted: #a5aeac;
+    --faint: #5185a3;
+    --emerald: #57a281;
+    --ok: #6cc69f;
+    --warn: #f6b73e;
     --bad: #e2675a;
     --radius: 12px;
     --display: 'Gmarket', 'Malgun Gothic', sans-serif;
@@ -48,9 +48,9 @@ button { color: inherit; }
     border: 1px solid transparent;
     border-radius: 10px;
     background:
-        linear-gradient(180deg, rgba(46, 40, 48, 0.86), rgba(22, 19, 25, 0.9)) padding-box,
-        linear-gradient(180deg, rgba(246, 214, 150, 0.55), rgba(160, 120, 60, 0.2)) border-box;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 244, 220, 0.06);
+        linear-gradient(180deg, rgba(29, 48, 59, 0.86), rgba(14, 24, 30, 0.9)) padding-box,
+        linear-gradient(180deg, rgba(255, 215, 141, 0.55), rgba(169, 123, 51, 0.2)) border-box;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 243, 220, 0.06);
     backdrop-filter: blur(6px);
 }
 #frameButtonDockWin .frameButton {
@@ -59,7 +59,7 @@ button { color: inherit; }
     display: inline-flex; align-items: center; justify-content: center;
     border: none; border-radius: 7px;
     background: transparent;
-    color: #e9d5a6;
+    color: #efd5a0;
     cursor: pointer;
     transition: background .15s ease, color .15s ease;
     -webkit-app-region: no-drag;
@@ -70,11 +70,11 @@ button { color: inherit; }
 #frameButtonDockWin .fRb svg rect { stroke: currentColor; }
 #frameButtonDockWin .frameButton:hover,
 #frameButtonDockWin .frameButton:focus-visible {
-    background: linear-gradient(180deg, rgba(246, 214, 150, 0.28), rgba(246, 214, 150, 0.12));
-    color: #fff3d2;
+    background: linear-gradient(180deg, rgba(255, 215, 141, 0.28), rgba(255, 215, 141, 0.12));
+    color: #fff1d2;
 }
 #frameButtonDockWin .fCb:hover,
-#frameButtonDockWin .fCb:focus-visible { background: linear-gradient(180deg, #d9584a, #a8352b) !important; color: #fff; }
+#frameButtonDockWin .fCb:focus-visible { background: linear-gradient(180deg, #d9584a, #a8352b) !important; color: #ffffff; }
 #frameButtonDockWin .frameButton:active { filter: brightness(0.9); }
 #frameMain, #frameContentWin { height: 46px; }
 #main { top: 0; height: 100% !important; background: none !important; }
@@ -92,7 +92,7 @@ button { color: inherit; }
     padding: 30px 16px 18px;
     overflow: hidden;
     background: linear-gradient(180deg, var(--side-bg-top) 0%, var(--side-bg-mid) 40%, var(--side-bg-low) 100%);
-    border-right: 1px solid rgba(226, 190, 120, 0.22);
+    border-right: 1px solid rgba(236, 191, 110, 0.22);
     box-shadow: 1px 0 0 rgba(0, 0, 0, 0.5), 8px 0 24px rgba(0, 0, 0, 0.35);
     -webkit-app-region: no-drag;
 }
@@ -102,7 +102,7 @@ body[data-shell] #lmSidebar { display: flex; }
     position: absolute; left: 0; bottom: 0;
     width: 100%;
     pointer-events: none;
-    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 28%);
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000000 28%);
 }
 
 .lmBrand {
@@ -115,7 +115,7 @@ body[data-shell] #lmSidebar { display: flex; }
 .lmServerIcon {
     width: 82px; height: 82px;
     border-radius: 14px;
-    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 18px rgba(214, 174, 98, 0.18));
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 18px rgba(224, 176, 88, 0.18));
 }
 .lmBrandTitle { width: 186px; margin-top: 8px; }
 #image_seal_container[update]::before,
@@ -137,26 +137,26 @@ body[data-shell] #lmSidebar { display: flex; }
     transition: background-color .15s ease, border-color .15s ease;
 }
 .lmNavItem img { width: 26px; height: 26px; object-fit: contain; flex: none; }
-.lmNavItem:hover { background: linear-gradient(90deg, rgba(255, 236, 200, 0.07), rgba(255, 236, 200, 0.02)); }
+.lmNavItem:hover { background: linear-gradient(90deg, rgba(255, 235, 200, 0.07), rgba(255, 235, 200, 0.02)); }
 .lmNavItem[aria-current="page"] {
-    color: #fff8e4;
-    border-color: rgba(245, 214, 140, 0.85);
+    color: #fff7e4;
+    border-color: rgba(254, 214, 131, 0.85);
     background:
-        linear-gradient(180deg, rgba(255, 233, 170, 0.28) 0%, rgba(255, 233, 170, 0) 55%),
-        linear-gradient(90deg, #6e5426 0%, #8a6a30 50%, #5e4720 100%);
+        linear-gradient(180deg, rgba(255, 229, 170, 0.28) 0%, rgba(255, 229, 170, 0) 55%),
+        linear-gradient(90deg, #745520 0%, #926c28 50%, #64481a 100%);
     box-shadow:
-        inset 0 1px 0 rgba(255, 244, 205, 0.5),
-        inset 0 -1px 0 rgba(40, 26, 8, 0.6),
-        0 0 16px rgba(240, 196, 110, 0.35),
+        inset 0 1px 0 rgba(255, 241, 205, 0.5),
+        inset 0 -1px 0 rgba(43, 28, 5, 0.6),
+        0 0 16px rgba(252, 198, 98, 0.35),
         0 4px 12px rgba(0, 0, 0, 0.4);
-    text-shadow: 0 1px 2px rgba(40, 24, 6, 0.8);
+    text-shadow: 0 1px 2px rgba(43, 26, 3, 0.8);
 }
 .lmNavBadge {
     display: none;
     position: absolute; right: 16px;
     width: 8px; height: 8px; border-radius: 50%;
     background: var(--ok);
-    box-shadow: 0 0 0 3px rgba(108, 216, 90, 0.2);
+    box-shadow: 0 0 0 3px rgba(108, 198, 159, 0.2);
 }
 body[data-launcher-update] .lmNavBadge { display: block; }
 
@@ -164,9 +164,9 @@ body[data-launcher-update] .lmNavBadge { display: block; }
     position: relative;
     margin-top: auto;
     font-size: 12.5px;
-    color: #e6dfd4;
+    color: #d9e1df;
     text-align: center;
-    text-shadow: 0 1px 3px #000, 0 0 8px #000;
+    text-shadow: 0 1px 3px #000000, 0 0 8px #000000;
 }
 
 /* Views that live next to the sidebar. */
@@ -182,8 +182,8 @@ body[data-launcher-update] .lmNavBadge { display: block; }
 #landingContainer {
     overflow: hidden;
     background:
-        radial-gradient(70% 50% at 70% 100%, rgba(120, 84, 170, 0.12), transparent 70%),
-        linear-gradient(180deg, #1f1c22 0%, #1b191e 100%) !important;
+        radial-gradient(70% 50% at 70% 100%, rgba(64, 144, 190, 0.12), transparent 70%),
+        linear-gradient(180deg, #14222a 0%, #121e25 100%) !important;
 }
 .lmLanding {
     height: 100%;
@@ -199,23 +199,23 @@ body[data-launcher-update] .lmNavBadge { display: block; }
     border: 1px solid var(--line);
     border-radius: var(--radius);
     box-shadow:
-        inset 0 1px 0 rgba(255, 240, 210, 0.08),
+        inset 0 1px 0 rgba(255, 239, 210, 0.08),
         0 0 0 1px rgba(0, 0, 0, 0.35),
         0 12px 28px rgba(0, 0, 0, 0.4);
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
 }
-.lmLabel { font-size: 14px; color: #e9e1d4; }
+.lmLabel { font-size: 14px; color: #ebe2d2; }
 
 /* Hero */
 #lmHero {
     position: relative;
     margin: 0 -22px;
     background:
-        linear-gradient(90deg, rgba(22, 18, 26, 0.78) 0%, rgba(22, 18, 26, 0.35) 30%, rgba(22, 18, 26, 0) 55%),
-        linear-gradient(0deg, #1e1b21 0%, rgba(30, 27, 33, 0.6) 14%, rgba(30, 27, 33, 0) 34%),
-        linear-gradient(180deg, rgba(20, 16, 24, 0.45) 0%, rgba(20, 16, 24, 0) 18%),
-        url('../images/lumenia/hero.jpg') center 40% / cover no-repeat;
+        linear-gradient(90deg, rgba(12, 25, 32, 0.78) 0%, rgba(12, 25, 32, 0.35) 30%, rgba(12, 25, 32, 0) 55%),
+        linear-gradient(0deg, #132129 0%, rgba(19, 33, 41, 0.6) 14%, rgba(19, 33, 41, 0) 34%),
+        linear-gradient(180deg, rgba(11, 22, 29, 0.45) 0%, rgba(11, 22, 29, 0) 18%),
+        url('../images/city/hero.png') calc(50% - 104px) 34% / max(2160px, 100%) auto no-repeat;
     display: flex;
     align-items: center;
 }
@@ -224,20 +224,20 @@ body[data-launcher-update] .lmNavBadge { display: block; }
     display: flex; align-items: center; gap: 14px;
     font-family: var(--display); font-weight: 500;
     font-size: 13px; letter-spacing: 7px;
-    color: #f0dca8;
+    color: #f6dba2;
     text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
 }
 .lmHeroKicker i {
     position: relative;
     display: block; width: 46px; height: 1px;
-    background: linear-gradient(90deg, transparent, #e7c77e);
+    background: linear-gradient(90deg, transparent, #f0c775);
 }
-.lmHeroKicker i:last-child { background: linear-gradient(90deg, #e7c77e, transparent); }
+.lmHeroKicker i:last-child { background: linear-gradient(90deg, #f0c775, transparent); }
 .lmHeroKicker i::after {
     content: '';
     position: absolute; top: -3px; right: -3px;
     width: 6px; height: 6px;
-    border: 1px solid #e7c77e;
+    border: 1px solid #f0c775;
     transform: rotate(45deg);
 }
 .lmHeroKicker i:last-child::after { right: auto; left: -3px; }
@@ -245,18 +245,18 @@ body[data-launcher-update] .lmNavBadge { display: block; }
     margin: 14px 0 12px;
     font-family: var(--display); font-weight: 700;
     font-size: 92px; line-height: 1; letter-spacing: -2px;
-    background: linear-gradient(180deg, #fffdf2 0%, #fbe7b0 38%, #e2b766 70%, #b98a3e 100%);
+    background: linear-gradient(180deg, #fffcf2 0%, #ffe5ac 38%, #edb95b 70%, #c48d33 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     filter:
-        drop-shadow(0 2px 0 #5a3a14)
-        drop-shadow(0 4px 0 rgba(48, 28, 8, 0.9))
+        drop-shadow(0 2px 0 #603e0e)
+        drop-shadow(0 4px 0 rgba(52, 31, 4, 0.9))
         drop-shadow(0 12px 22px rgba(0, 0, 0, 0.6));
 }
 .lmHeroLine {
     margin: 0;
     font-size: 19px;
-    color: #f7f0e2;
+    color: #f9f0e0;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9), 0 0 2px rgba(0, 0, 0, 0.8);
 }
 
@@ -266,10 +266,10 @@ body[data-launcher-update] .lmNavBadge { display: block; }
     display: flex; align-items: center; gap: 14px;
     min-width: 290px;
     padding: 10px 16px 10px 10px;
-    border: 1px solid rgba(226, 190, 120, 0.5);
+    border: 1px solid rgba(236, 191, 110, 0.5);
     border-radius: var(--radius);
-    background: linear-gradient(180deg, rgba(44, 38, 46, 0.92), rgba(24, 21, 27, 0.94));
-    box-shadow: inset 0 1px 0 rgba(255, 240, 210, 0.12), 0 10px 26px rgba(0, 0, 0, 0.45);
+    background: linear-gradient(180deg, rgba(27, 46, 57, 0.92), rgba(15, 26, 33, 0.94));
+    box-shadow: inset 0 1px 0 rgba(255, 239, 210, 0.12), 0 10px 26px rgba(0, 0, 0, 0.45);
     cursor: pointer;
     text-align: left;
     -webkit-app-region: no-drag;
@@ -280,9 +280,9 @@ body[data-launcher-update] .lmNavBadge { display: block; }
     display: block;
     width: 54px !important; height: 54px !important;
     border-radius: 8px !important;
-    border: 1px solid rgba(226, 190, 120, 0.6) !important;
+    border: 1px solid rgba(236, 191, 110, 0.6) !important;
     box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.4) !important;
-    background-color: #3a2f2c !important;
+    background-color: #1f3847 !important;
     background-size: 42px !important;
     background-position: center !important;
     image-rendering: pixelated;
@@ -294,12 +294,12 @@ body[data-launcher-update] .lmNavBadge { display: block; }
     letter-spacing: 0; text-shadow: none; text-align: left;
     color: var(--ink);
 }
-.lmAccountState { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #ddd5c8; }
+.lmAccountState { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #ced7d5; }
 .lmAccountState i { display: none; width: 10px; height: 10px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 6px var(--ok); }
 #lmAccount[data-signed-in] .lmAccountState i { display: block; }
 .lmChevron {
     width: 9px; height: 9px; margin: 0 4px 6px 6px;
-    border-right: 2px solid #e9e1d4; border-bottom: 2px solid #e9e1d4;
+    border-right: 2px solid #ebe2d2; border-bottom: 2px solid #ebe2d2;
     transform: rotate(45deg);
 }
 
@@ -313,7 +313,7 @@ body[data-launcher-update] .lmNavBadge { display: block; }
 }
 .lmStatusCard { display: flex; align-items: center; gap: 14px; padding: 14px 20px; min-height: 76px; }
 .lmStatusCell { display: flex; align-items: center; gap: 18px; flex: 1; }
-.lmStatusDivider { width: 1px; align-self: stretch; margin: 4px 22px; background: linear-gradient(180deg, transparent, rgba(255, 228, 176, 0.22), transparent); }
+.lmStatusDivider { width: 1px; align-self: stretch; margin: 4px 22px; background: linear-gradient(180deg, transparent, rgba(255, 227, 176, 0.22), transparent); }
 .lmStatusIcon { width: 52px; height: auto; flex: none; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5)); }
 #lmServerCard:not([data-online]) .lmStatusCell:first-child .lmStatusIcon { filter: grayscale(1) brightness(0.8); }
 .lmStatusValue {
@@ -329,7 +329,7 @@ body[data-launcher-update] .lmNavBadge { display: block; }
 .lmStatusValue[data-state="loading"] { color: var(--muted); }
 #lmServerCard .lmPlayers {
     margin: 3px 0 0; letter-spacing: 0; text-shadow: none;
-    font-family: var(--display); font-weight: 500; font-size: 27px; color: #c8bfb2;
+    font-family: var(--display); font-weight: 500; font-size: 27px; color: #b8c2bf;
 }
 .lmPlayers b { font-weight: 700; color: var(--gold-hi); }
 
@@ -338,24 +338,24 @@ body[data-launcher-update] .lmNavBadge { display: block; }
 .lmVersionLine .lmLabel { font-family: var(--display); font-weight: 500; font-size: 19px; color: var(--ink); }
 .lmVersionLine b { font-family: var(--display); font-weight: 700; font-size: 27px; color: var(--gold-hi); }
 .lmPackState { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 15px; color: var(--ink); white-space: nowrap; }
-.lmPackState::after { content: ''; width: 20px; height: 20px; background: url('../images/lumenia/ic_check.png') center / contain no-repeat; }
+.lmPackState::after { content: ''; width: 20px; height: 20px; background: url('../images/city/ic_check.png') center / contain no-repeat; }
 .lmPackState[data-state="pending"]::after { background: var(--warn); border-radius: 50%; width: 12px; height: 12px; }
 .lmPackState[data-state="unknown"]::after { display: none; }
 
 .lmGhostButton {
     display: inline-flex; align-items: center; gap: 10px;
     height: 46px; padding: 0 18px;
-    border: 1px solid rgba(226, 190, 120, 0.45);
+    border: 1px solid rgba(236, 191, 110, 0.45);
     border-radius: 9px;
-    background: linear-gradient(180deg, rgba(70, 60, 62, 0.75), rgba(36, 31, 36, 0.85));
-    box-shadow: inset 0 1px 0 rgba(255, 240, 210, 0.12), 0 4px 10px rgba(0, 0, 0, 0.35);
+    background: linear-gradient(180deg, rgba(43, 71, 87, 0.75), rgba(22, 37, 45, 0.85));
+    box-shadow: inset 0 1px 0 rgba(255, 239, 210, 0.12), 0 4px 10px rgba(0, 0, 0, 0.35);
     font-size: 15px;
     cursor: pointer; white-space: nowrap;
 }
 .lmGhostButton img { width: 26px; height: auto; }
 .lmFolderButtons { display: flex; flex-direction: column; gap: 8px; flex: none; }
 .lmFolderButtons .lmGhostButton { height: 38px; justify-content: flex-start; }
-.lmGhostButton:hover { border-color: var(--gold-hi); background: linear-gradient(180deg, rgba(92, 78, 70, 0.8), rgba(44, 38, 40, 0.9)); }
+.lmGhostButton:hover { border-color: var(--gold-hi); background: linear-gradient(180deg, rgba(50, 89, 112, 0.8), rgba(27, 45, 55, 0.9)); }
 
 /* Launch row */
 .lmLaunchRow { display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: center; }
@@ -365,7 +365,7 @@ body[data-launcher-update] .lmNavBadge { display: block; }
 body[data-launcher-update] .lmCheck { filter: hue-rotate(-70deg) saturate(1.3); }
 .lmLaunchTitle { font-family: var(--display); font-weight: 700; font-size: 19px; }
 .lmLaunchTitle[data-action] { cursor: pointer; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
-.lmLaunchSub { margin-top: 5px; font-size: 14.5px; color: #ddd5c8; }
+.lmLaunchSub { margin-top: 5px; font-size: 14.5px; color: #ced7d5; }
 
 #launch_details.lmLaunchProgress { position: static; top: auto; width: 100%; flex-direction: column; gap: 10px; }
 .lmProgressTop { display: flex; justify-content: space-between; gap: 16px; }
@@ -379,13 +379,13 @@ body[data-launcher-update] .lmCheck { filter: hue-rotate(-70deg) saturate(1.3); 
     width: 100% !important; height: 10px;
     border-radius: 5px; overflow: hidden;
     background: rgba(0, 0, 0, 0.35);
-    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6), 0 1px 0 rgba(255, 240, 210, 0.06);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6), 0 1px 0 rgba(255, 239, 210, 0.06);
 }
 #launch_progress[value]::-webkit-progress-bar { background: transparent; }
 #launch_progress[value]::-webkit-progress-value {
     border-radius: 5px;
-    background: linear-gradient(180deg, #a6ec84 0%, #4fb44a 50%, #2f8a31 100%);
-    box-shadow: 0 0 10px rgba(120, 220, 100, 0.5);
+    background: linear-gradient(180deg, #93ddbd 0%, #59a584 50%, #3c7d61 100%);
+    box-shadow: 0 0 10px rgba(117, 203, 166, 0.5);
 }
 
 /* The play button is the art from the reference, text included. */
@@ -394,12 +394,12 @@ body[data-launcher-update] .lmCheck { filter: hue-rotate(-70deg) saturate(1.3); 
     width: 420px; height: 108px;
     padding: 0;
     border: none;
-    background: url('../images/lumenia/play_button.png') center / contain no-repeat;
+    background: url('../images/city/play_button.png') center / contain no-repeat;
     cursor: pointer;
     transition: filter .15s ease, transform .1s ease;
 }
 #launch_button.lmPlay:hover,
-#launch_button.lmPlay:focus-visible { filter: brightness(1.12) saturate(1.08) drop-shadow(0 0 14px rgba(240, 200, 110, 0.35)); text-shadow: none; outline: none; }
+#launch_button.lmPlay:focus-visible { filter: brightness(1.12) saturate(1.08) drop-shadow(0 0 14px rgba(252, 200, 98, 0.35)); text-shadow: none; outline: none; }
 #launch_button.lmPlay:active { transform: translateY(1px); filter: brightness(0.95); }
 #launch_button.lmPlay:disabled { filter: grayscale(0.9) brightness(0.6); cursor: default; }
 body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grayscale(0.7) brightness(0.6); }
@@ -407,8 +407,8 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
 /* ---------- Settings beside the sidebar ---------- */
 #settingsContainer {
     background:
-        linear-gradient(180deg, rgba(30, 26, 32, 0.9), rgba(27, 24, 30, 0.97)),
-        url('../images/lumenia/hero.jpg') center / cover no-repeat !important;
+        linear-gradient(180deg, rgba(19, 32, 39, 0.9), rgba(17, 30, 37, 0.97)),
+        url('../images/city/hero.png') center / cover no-repeat !important;
 }
 #settingsContainer:before { display: none; }
 #settingsContainerLeft { width: 200px; flex: none; padding-top: 46px; border-right: 1px solid var(--line); }
@@ -424,24 +424,24 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
     font-family: var(--body); font-size: 14px; color: var(--muted);
 }
 .settingsNavItem:hover, .settingsNavItem:focus { color: var(--ink); text-shadow: none; background: rgba(255, 255, 255, 0.04); }
-.settingsNavItem[selected] { color: var(--gold-hi); font-weight: bold; text-shadow: none; background: rgba(212, 175, 95, 0.12); }
+.settingsNavItem[selected] { color: var(--gold-hi); font-weight: bold; text-shadow: none; background: rgba(223, 176, 84, 0.12); }
 .settingsNavSpacer { height: 14px; }
 #settingsNavContentBottom { position: static; margin-top: 26px; padding: 0 12px; }
 .settingsNavDivider { display: none; }
 #settingsNavDone {
     margin: 0; padding: 9px 22px;
     border: 1px solid var(--gold); border-radius: 8px;
-    background: rgba(212, 175, 95, 0.14); color: var(--gold-hi);
+    background: rgba(223, 176, 84, 0.14); color: var(--gold-hi);
     font-family: var(--display); font-weight: 700; font-size: 14px;
 }
-#settingsNavDone:hover, #settingsNavDone:focus { text-shadow: none; background: rgba(212, 175, 95, 0.24); }
+#settingsNavDone:hover, #settingsNavDone:focus { text-shadow: none; background: rgba(223, 176, 84, 0.24); }
 .settingsTabHeaderText { font-family: var(--display); font-weight: 700; color: var(--ink); }
 .settingsTabHeaderDesc { color: var(--muted); }
 .settingsSwitchContainer input:checked + .toggleSwitchSlider { background-color: var(--emerald); }
 
 /* ---------- Login and dialogs keep the background art under a night veil ---------- */
-#welcomeContainer, #loginContainer, #loginOptionsContainer, #waitingContainer { background: rgba(24, 20, 26, 0.72); }
-#overlayContainer { background: rgba(16, 13, 18, 0.7); }
+#welcomeContainer, #loginContainer, #loginOptionsContainer, #waitingContainer { background: rgba(14, 25, 32, 0.72); }
+#overlayContainer { background: rgba(9, 17, 22, 0.7); }
 #overlayContent, #serverSelectContent, #accountSelectContent {
     background: var(--panel-solid);
     border: 1px solid var(--line-strong);
@@ -455,13 +455,13 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
     padding: 8px 26px;
     border: 1px solid var(--gold);
     border-radius: 8px;
-    background: rgba(212, 175, 95, 0.16);
+    background: rgba(223, 176, 84, 0.16);
     color: var(--gold-hi);
     font-family: var(--display); font-weight: 700; font-size: 14px;
 }
 #overlayAcknowledge:hover, #serverSelectConfirm:hover, #accountSelectConfirm:hover,
 #overlayAcknowledge:focus, #serverSelectConfirm:focus, #accountSelectConfirm:focus {
-    background: rgba(212, 175, 95, 0.28); box-shadow: none; text-shadow: none;
+    background: rgba(223, 176, 84, 0.28); box-shadow: none; text-shadow: none;
 }
 #serverSelectCancel, #accountSelectCancel, #overlayDismiss { margin-top: 8px; font-family: var(--body); font-size: 13px; color: var(--muted); }
 .loginOptionButton { border-radius: 8px; }
@@ -470,25 +470,25 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
 .lmCard {
     border: 1px solid transparent;
     background:
-        linear-gradient(180deg, rgba(50, 44, 54, 0.9) 0%, rgba(28, 25, 32, 0.94) 100%) padding-box,
-        linear-gradient(180deg, rgba(246, 214, 150, 0.42) 0%, rgba(246, 214, 150, 0.1) 38%, rgba(255, 255, 255, 0.05) 100%) border-box;
+        linear-gradient(180deg, rgba(32, 54, 66, 0.9) 0%, rgba(18, 31, 39, 0.94) 100%) padding-box,
+        linear-gradient(180deg, rgba(255, 215, 141, 0.42) 0%, rgba(255, 215, 141, 0.1) 38%, rgba(255, 255, 255, 0.05) 100%) border-box;
     box-shadow:
-        inset 0 1px 0 rgba(255, 244, 220, 0.07),
+        inset 0 1px 0 rgba(255, 243, 220, 0.07),
         0 14px 30px rgba(0, 0, 0, 0.42),
         0 2px 6px rgba(0, 0, 0, 0.3);
 }
 #lmAccount {
     border: 1px solid transparent;
     background:
-        linear-gradient(180deg, rgba(48, 41, 49, 0.9), rgba(24, 21, 27, 0.94)) padding-box,
-        linear-gradient(160deg, rgba(250, 222, 160, 0.75), rgba(180, 136, 66, 0.35) 50%, rgba(250, 222, 160, 0.55)) border-box;
+        linear-gradient(180deg, rgba(30, 49, 60, 0.9), rgba(15, 26, 33, 0.94)) padding-box,
+        linear-gradient(160deg, rgba(255, 221, 155, 0.75), rgba(190, 139, 56, 0.35) 50%, rgba(255, 221, 155, 0.55)) border-box;
 }
 #lmAccount:hover { filter: brightness(1.08); }
 .lmGhostButton {
     border: 1px solid transparent;
     background:
-        linear-gradient(180deg, rgba(72, 62, 64, 0.85), rgba(36, 31, 36, 0.92)) padding-box,
-        linear-gradient(180deg, rgba(246, 214, 150, 0.6), rgba(160, 120, 60, 0.3)) border-box;
+        linear-gradient(180deg, rgba(44, 73, 90, 0.85), rgba(22, 37, 45, 0.92)) padding-box,
+        linear-gradient(180deg, rgba(255, 215, 141, 0.6), rgba(169, 123, 51, 0.3)) border-box;
 }
 .lmGhostButton:hover { filter: brightness(1.12); }
 
@@ -498,52 +498,55 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
     position: absolute; inset: 0;
     pointer-events: none;
     background:
-        radial-gradient(55% 70% at 78% 0%, rgba(255, 214, 140, 0.22), transparent 70%),
-        radial-gradient(40% 60% at 0% 100%, rgba(130, 90, 190, 0.18), transparent 70%);
+        radial-gradient(55% 70% at 78% 0%, rgba(255, 213, 140, 0.22), transparent 70%),
+        radial-gradient(40% 60% at 0% 100%, rgba(83, 155, 198, 0.18), transparent 70%);
     mix-blend-mode: screen;
 }
 #lmHero::after {
     content: '';
     position: absolute; inset: 0;
     pointer-events: none;
-    background: url('../images/lumenia/grain.png');
+    background: url('../images/city/grain.png');
     opacity: 0.05;
     mix-blend-mode: overlay;
 }
 .lmHeroText, #lmAccount { z-index: 2; }
 .lmHeroText { position: relative; }
 
-/* Fireflies drifting over the hero. */
+/* 이 서버에는 늘 비가 온다. */
 .lmFireflies { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
 .lmFireflies i {
-    position: absolute;
-    width: 4px; height: 4px; border-radius: 50%;
-    background: #ffe7a6;
-    box-shadow: 0 0 6px 2px rgba(255, 220, 130, 0.65), 0 0 16px 4px rgba(255, 200, 100, 0.25);
-    opacity: 0;
-    animation: lmFloat 14s ease-in-out infinite, lmTwinkle 4s ease-in-out infinite;
+    position: absolute; top: -40px;
+    width: 2px; height: 18px;
+    background: linear-gradient(180deg, transparent, rgba(143, 211, 207, 0.55));
+    transform: rotate(9deg);
+    animation: lmRain 1.1s linear infinite;
 }
-.lmFireflies i:nth-child(1)  { left: 52%; top: 62%; animation-delay: 0s, .4s; }
-.lmFireflies i:nth-child(2)  { left: 61%; top: 40%; animation-delay: -3s, 1.2s; animation-duration: 17s, 5s; }
-.lmFireflies i:nth-child(3)  { left: 72%; top: 70%; animation-delay: -6s, 2s; }
-.lmFireflies i:nth-child(4)  { left: 83%; top: 48%; animation-delay: -9s, .8s; animation-duration: 19s, 4.5s; }
-.lmFireflies i:nth-child(5)  { left: 91%; top: 66%; animation-delay: -2s, 2.6s; }
-.lmFireflies i:nth-child(6)  { left: 44%; top: 78%; animation-delay: -11s, 1.6s; animation-duration: 16s, 3.6s; width: 3px; height: 3px; }
-.lmFireflies i:nth-child(7)  { left: 66%; top: 82%; animation-delay: -5s, 3s; width: 3px; height: 3px; }
-.lmFireflies i:nth-child(8)  { left: 77%; top: 30%; animation-delay: -8s, .2s; animation-duration: 21s, 5.5s; width: 3px; height: 3px; }
-.lmFireflies i:nth-child(9)  { left: 58%; top: 54%; animation-delay: -13s, 2.2s; width: 3px; height: 3px; }
-.lmFireflies i:nth-child(10) { left: 88%; top: 84%; animation-delay: -4s, 1s; animation-duration: 18s, 4.2s; }
-@keyframes lmFloat {
-    0%   { transform: translate(0, 0); }
-    25%  { transform: translate(18px, -22px); }
-    50%  { transform: translate(-10px, -40px); }
-    75%  { transform: translate(14px, -18px); }
-    100% { transform: translate(0, 0); }
-}
-@keyframes lmTwinkle {
-    0%, 100% { opacity: 0; }
-    40%, 60% { opacity: 0.9; }
-}
+.lmFireflies i:nth-child(1) { left: 9%; animation-delay: -0.00s; animation-duration: 0.85s; }
+.lmFireflies i:nth-child(2) { left: 46%; animation-delay: -0.37s; animation-duration: 0.98s; }
+.lmFireflies i:nth-child(3) { left: 83%; animation-delay: -0.74s; animation-duration: 1.11s; }
+.lmFireflies i:nth-child(4) { left: 22%; animation-delay: -1.11s; animation-duration: 1.24s; }
+.lmFireflies i:nth-child(5) { left: 59%; animation-delay: -0.18s; animation-duration: 1.37s; }
+.lmFireflies i:nth-child(6) { left: 96%; animation-delay: -0.55s; animation-duration: 0.90s; }
+.lmFireflies i:nth-child(7) { left: 35%; animation-delay: -0.92s; animation-duration: 1.03s; }
+.lmFireflies i:nth-child(8) { left: 72%; animation-delay: -1.29s; animation-duration: 1.16s; }
+.lmFireflies i:nth-child(9) { left: 11%; animation-delay: -0.36s; animation-duration: 1.29s; }
+.lmFireflies i:nth-child(10) { left: 48%; animation-delay: -0.73s; animation-duration: 1.42s; }
+.lmFireflies i:nth-child(11) { left: 85%; animation-delay: -1.10s; animation-duration: 0.95s; }
+.lmFireflies i:nth-child(12) { left: 24%; animation-delay: -0.17s; animation-duration: 1.08s; }
+.lmFireflies i:nth-child(13) { left: 61%; animation-delay: -0.54s; animation-duration: 1.21s; }
+.lmFireflies i:nth-child(14) { left: 0%; animation-delay: -0.91s; animation-duration: 1.34s; }
+.lmFireflies i:nth-child(15) { left: 37%; animation-delay: -1.28s; animation-duration: 0.87s; }
+.lmFireflies i:nth-child(16) { left: 74%; animation-delay: -0.35s; animation-duration: 1.00s; }
+.lmFireflies i:nth-child(17) { left: 13%; animation-delay: -0.72s; animation-duration: 1.13s; }
+.lmFireflies i:nth-child(18) { left: 50%; animation-delay: -1.09s; animation-duration: 1.26s; }
+.lmFireflies i:nth-child(19) { left: 87%; animation-delay: -0.16s; animation-duration: 1.39s; }
+.lmFireflies i:nth-child(20) { left: 26%; animation-delay: -0.53s; animation-duration: 0.92s; }
+.lmFireflies i:nth-child(21) { left: 63%; animation-delay: -0.90s; animation-duration: 1.05s; }
+.lmFireflies i:nth-child(22) { left: 2%; animation-delay: -1.27s; animation-duration: 1.18s; }
+.lmFireflies i:nth-child(23) { left: 39%; animation-delay: -0.34s; animation-duration: 1.31s; }
+.lmFireflies i:nth-child(24) { left: 76%; animation-delay: -0.71s; animation-duration: 1.44s; }
+@keyframes lmRain { to { transform: translate(-70px, 620px) rotate(9deg); } }
 
 /* Lantern in the sidebar art breathes a little. */
 .lmLanternGlow {
@@ -553,7 +556,7 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
     margin: -75px 0 0 -75px;
     transform: translate(-50%, 50%);
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(255, 196, 96, 0.32) 0%, rgba(255, 170, 70, 0.12) 35%, transparent 70%);
+    background: radial-gradient(circle, rgba(255, 196, 96, 0.32) 0%, rgba(255, 177, 70, 0.12) 35%, transparent 70%);
     pointer-events: none;
     mix-blend-mode: screen;
     animation: lmFlicker 5s ease-in-out infinite;
@@ -569,7 +572,7 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
 /* One shimmer across the title when the home screen opens. */
 .lmHeroTitle { position: relative; }
 .lmHeroTitle::after {
-    content: '루메니아';
+    content: none;
     position: absolute; inset: 0;
     background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 245, 0.9) 50%, transparent 65%);
     background-size: 250% 100%;
@@ -587,34 +590,34 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
     content: '';
     position: absolute; top: -12px; left: 20px; right: 20px;
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(246, 214, 150, 0.28), transparent);
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 141, 0.28), transparent);
 }
 .lmNavItem[aria-current="page"]::before {
     content: '';
     position: absolute; left: -9px; top: 50%;
     width: 7px; height: 7px;
-    background: linear-gradient(135deg, #fff2c4, #d6ae62);
+    background: linear-gradient(135deg, #ffeec4, #e0b058);
     transform: translateY(-50%) rotate(45deg);
-    box-shadow: 0 0 8px rgba(255, 214, 140, 0.8);
+    box-shadow: 0 0 8px rgba(255, 213, 140, 0.8);
 }
 
 /* Play button: clean art, glow and diamonds drawn here. */
 .lmLaunchWrap { margin-right: 0; padding: 0 14px; }
 #launch_button.lmPlay {
     width: 400px; height: 100px;
-    filter: drop-shadow(0 0 12px rgba(242, 200, 110, 0.28)) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.5));
+    filter: drop-shadow(0 0 12px rgba(254, 201, 98, 0.28)) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.5));
 }
 #launch_button.lmPlay:hover,
 #launch_button.lmPlay:focus-visible {
-    filter: brightness(1.1) saturate(1.06) drop-shadow(0 0 18px rgba(250, 214, 130, 0.5)) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.5));
+    filter: brightness(1.1) saturate(1.06) drop-shadow(0 0 18px rgba(255, 212, 125, 0.5)) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.5));
 }
 .lmLaunchWrap::before,
 .lmLaunchWrap::after {
     content: '';
     position: absolute; top: 50%;
     width: 9px; height: 9px;
-    background: linear-gradient(135deg, #fff2c4 0%, #e0b862 50%, #9c7330 100%);
-    box-shadow: 0 0 8px rgba(255, 214, 140, 0.6);
+    background: linear-gradient(135deg, #ffeec4 0%, #ebb957 50%, #a67626 100%);
+    box-shadow: 0 0 8px rgba(255, 213, 140, 0.6);
     transform: translateY(-50%) rotate(45deg);
 }
 .lmLaunchWrap::before { left: 0; }
@@ -623,7 +626,7 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
 .lmLaunchBar::before {
     content: '';
     position: absolute; top: 0; left: 10%; right: 10%; height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(255, 226, 160, 0.45), transparent);
+    background: linear-gradient(90deg, transparent, rgba(255, 223, 160, 0.45), transparent);
 }
 
 /* Grain over the whole home screen for a printed, less digital feel. */
@@ -631,7 +634,7 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
     content: '';
     position: absolute; inset: 0;
     pointer-events: none;
-    background: url('../images/lumenia/grain.png');
+    background: url('../images/city/grain.png');
     opacity: 0.035;
     mix-blend-mode: overlay;
 }
@@ -646,9 +649,9 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
 .lmLoadBg {
     position: absolute; inset: -30px;
     background:
-        radial-gradient(60% 55% at 50% 45%, rgba(28, 26, 32, 0.35), rgba(20, 18, 24, 0.92) 75%),
-        linear-gradient(180deg, rgba(20, 18, 24, 0.2), rgba(20, 18, 24, 0.85)),
-        url('../images/lumenia/hero.jpg') center / cover no-repeat;
+        radial-gradient(60% 55% at 50% 45%, rgba(19, 32, 39, 0.35), rgba(13, 23, 29, 0.92) 75%),
+        linear-gradient(180deg, rgba(13, 23, 29, 0.2), rgba(13, 23, 29, 0.85)),
+        url('../images/city/hero.png') center / cover no-repeat;
     filter: blur(10px) saturate(1.1);
 }
 #loadingContent { z-index: 1; gap: 0; animation: lmRise .8s ease-out both; }
@@ -663,30 +666,30 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
 .lmLoadHalo {
     position: absolute; inset: 30px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(255, 210, 130, 0.28), rgba(255, 190, 100, 0.08) 55%, transparent 72%);
+    background: radial-gradient(circle, rgba(255, 209, 130, 0.28), rgba(255, 193, 100, 0.08) 55%, transparent 72%);
     animation: lmFlicker 4s ease-in-out infinite;
 }
 #loadSpinnerImage.lmLoadRing {
     position: absolute; inset: 0;
     width: auto; height: auto;
     border-radius: 50%;
-    background: conic-gradient(from 0deg, transparent 0deg, rgba(246, 214, 150, 0.05) 60deg, #f3d68f 200deg, #fff3cf 230deg, transparent 232deg 360deg);
-    -webkit-mask: radial-gradient(circle, transparent 104px, #000 105px, #000 108px, transparent 109px);
-    mask: radial-gradient(circle, transparent 104px, #000 105px, #000 108px, transparent 109px);
-    filter: drop-shadow(0 0 6px rgba(255, 214, 140, 0.7));
+    background: conic-gradient(from 0deg, transparent 0deg, rgba(255, 215, 141, 0.05) 60deg, #fcd686 200deg, #fff0cf 230deg, transparent 232deg 360deg);
+    -webkit-mask: radial-gradient(circle, transparent 104px, #000000 105px, #000000 108px, transparent 109px);
+    mask: radial-gradient(circle, transparent 104px, #000000 105px, #000000 108px, transparent 109px);
+    filter: drop-shadow(0 0 6px rgba(255, 213, 140, 0.7));
 }
 #loadSpinnerImage.lmLoadRing.rotating { animation: rotating 2.6s linear infinite; }
 #loadSpinnerContainer::before {
     content: '';
     position: absolute; inset: 4px;
     border-radius: 50%;
-    border: 1px solid rgba(246, 214, 150, 0.22);
+    border: 1px solid rgba(255, 215, 141, 0.22);
 }
 .lmLoadName {
     margin-top: 18px;
     font-family: 'Gmarket', sans-serif; font-weight: 700;
     font-size: 30px; letter-spacing: 0.02em;
-    background: linear-gradient(180deg, #fff3cf 0%, #f3d68f 45%, #c99a4c 100%);
+    background: linear-gradient(180deg, #fff0cf 0%, #fcd686 45%, #d49d41 100%);
     -webkit-background-clip: text; background-clip: text;
     -webkit-text-fill-color: transparent;
     filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.6));
@@ -694,20 +697,20 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
 .lmLoadSub {
     margin-top: 6px;
     font-size: 11px; letter-spacing: 0.32em;
-    color: rgba(233, 213, 166, 0.7);
+    color: rgba(239, 213, 160, 0.7);
 }
 .lmLoadBar {
     position: relative;
     width: 180px; height: 2px;
     margin-top: 22px;
     border-radius: 2px;
-    background: rgba(246, 214, 150, 0.15);
+    background: rgba(255, 215, 141, 0.15);
     overflow: hidden;
 }
 .lmLoadBar i {
     position: absolute; top: 0; bottom: 0; left: -40%;
     width: 40%;
-    background: linear-gradient(90deg, transparent, #f3d68f, transparent);
+    background: linear-gradient(90deg, transparent, #fcd686, transparent);
     animation: lmLoadSlide 1.4s ease-in-out infinite;
 }
 @keyframes lmLoadSlide { to { left: 100%; } }
@@ -718,3 +721,20 @@ body[data-launching] #launch_button.lmPlay { pointer-events: none; filter: grays
     .lmLanternGlow, .lmHeroText, #loadingContent, .lmLoadHalo { animation: none; }
     #loadSpinnerImage.lmLoadRing.rotating { animation-duration: 8s; }
 }
+
+/* ---------- 도트 그림은 뭉개지 않는다 ---------- */
+#lmHero, #settingsContainer, .lmLoadBg, .lmPlay, .lmSideVines, .lmSideBottom, .lmServerIcon, .lmBrandTitle, .lmNavItem img,
+.lmStatusIcon, .lmGrass, .lmCheck, .lmGhostButton img, #loadCenterImage, .lmHeroLogo { image-rendering: pixelated; }
+.lmHeroTitle { background: none; -webkit-text-fill-color: initial; letter-spacing: 0; margin: 14px 0 6px -10px; font-size: 0; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.55)); }
+.lmHeroLogo { display: block; width: 480px; height: auto; }
+.lmServerIcon { width: 96px; height: 96px; border-radius: 0; }
+.lmBrandTitle { width: 196px; }
+.lmSideVines { width: 50px; opacity: 0.85; }
+.lmSideBottom { width: 232px; }
+.lmLanternGlow { left: 74px; bottom: 138px; }
+#loadCenterImage { border-radius: 0; }
+.lmLoadBg { filter: none; }
+.lmStatusValue[data-state="waiting"] { color: var(--gold-hi); }
+.lmStatusValue[data-state="waiting"] i { background: var(--gold); }
+.lmNavItem[aria-current="page"] { background: linear-gradient(180deg, #c8691c 0%, #7a3b12 100%); border-color: #ffd56a; }
+#loginOptionMojang { display: none; } /* 모장 계정 로그인은 서비스가 끝났다 */

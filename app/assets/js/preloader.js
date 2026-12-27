@@ -39,6 +39,8 @@ function onDistroLoad(data){
             ConfigManager.save()
         }
     }
+    // 화면 스크립트보다 먼저 끝나면 아래 신호가 사라지므로 결과를 남겨 둔다 (uibinder.js 가 확인).
+    globalThis.distributionIndexResult = data != null
     ipcRenderer.send('distributionIndexDone', data != null)
 }
 

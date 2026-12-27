@@ -1,4 +1,4 @@
-name: Release Lumenia Launcher
+name: Release Drowned City Launcher
 
 # 버전 태그(v1.0.1 등)를 푸시하면 Windows 설치파일을 빌드해서
 # GitHub Release에 올립니다. 설치된 런처는 이 Release를 보고 자동 업데이트합니다.
